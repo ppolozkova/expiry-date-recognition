@@ -1,0 +1,6 @@
+fifo minus previous, columns recall/error [[40.2, -32.58], [54.48, -22.25]]
+linked minus fifo [[8.14, -8.92], [14.85, -4.75]]
+linked minus previous, columns recall/error [[52.65, -38.58], [64.95, -29.67]]
+context minus previous, columns recall/error [[52.65, -38.58], [64.95, -29.67]]
+unique minus previous, columns recall/error [[-10.89, -21.08], [-4.58, -7.17]]
+keyword minus previous, columns recall/error [[-9.88, -39.42], [-4.25, -30.42]]

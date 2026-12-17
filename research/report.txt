@@ -1,0 +1,22 @@
+new 1200 unique 529 87
+new 1200 keyword 351 7
+new 1200 context 527 10
+new 1200 strict 525 8
+new 1200 linked 527 10
+norm 1200 unique 435 101
+norm 1200 keyword 264 5
+norm 1200 context 409 9
+norm 1200 strict 405 7
+norm 1200 linked 409 9
+new 537 0.94054
+norm 418 0.95792
+new unique [[-1.78, -7.25], [5.29, -3.0]]
+new keyword [[17.09, 0.0], [32.12, 0.5]]
+new linked [[0.0, 0.0], [0.0, 0.0]]
+new noG [[17.09, 0.0], [32.12, 0.5]]
+new matched [[3.75, -3.17], [9.97, -0.33]]
+norm unique [[-4.52, -7.58], [0.27, -3.42]]
+norm keyword [[13.62, 0.0], [25.85, 1.58]]
+norm linked [[0.0, 0.0], [0.0, 0.0]]
+norm noG [[13.62, 0.0], [25.85, 1.58]]
+norm matched [[5.28, -3.0], [10.83, -0.5]]

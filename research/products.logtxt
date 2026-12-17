@@ -1,0 +1,12 @@
+[INFO] 2026-12-17 17:21:02,694 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-17 17:21:02,726 [RapidOCR] main.py:63: Using PP-OCRv6_det_tiny.onnx
+[INFO] 2026-12-17 17:21:02,807 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-17 17:21:02,808 [RapidOCR] main.py:63: Using PP-OCRv6_rec_tiny.onnx
+0
+100
+200
+300
+[WARNING] 2026-12-17 17:21:59,072 [RapidOCR] main.py:164: The text detection result is empty
+400
+500
+600

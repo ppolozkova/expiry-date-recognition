@@ -1,0 +1,6 @@
+[INFO] 2026-12-17 16:54:49,691 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-17 16:54:49,710 [RapidOCR] main.py:63: Using ch_PP-OCRv5_det_mobile.onnx
+[INFO] 2026-12-17 16:54:49,780 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-17 16:54:49,781 [RapidOCR] main.py:63: Using en_PP-OCRv5_rec_mobile.onnx
+0
+100

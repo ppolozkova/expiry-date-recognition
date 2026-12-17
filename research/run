@@ -1,0 +1,6 @@
+set -e
+python validate.py
+for file in pilot5 pilot6; do python score.py data "$file"; done
+for file in new norm; do python score.py corpus "$file"; done
+python match.py
+python analyze.py pilot5 pilot6 new norm

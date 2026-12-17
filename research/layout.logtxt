@@ -1,0 +1,16 @@
+[INFO] 2026-12-17 17:20:30,354 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-17 17:20:30,653 [RapidOCR] main.py:63: Using PP-OCRv6_det_tiny.onnx
+[INFO] 2026-12-17 17:20:30,986 [RapidOCR] base.py:23: Using engine_name: onnxruntime
+[INFO] 2026-12-17 17:20:30,986 [RapidOCR] main.py:63: Using PP-OCRv6_rec_tiny.onnx
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1000
+1100
