@@ -2,7 +2,7 @@
 import re,sys,json
 from methods import methods
 from score import D,M
-with open('products.jsonl','w') as f:
+with open('results/products.jsonl','w') as f:
  for r in map(json.loads,open(sys.argv[1])):
     before=methods(r['boxes'])
     for b in r['boxes']:

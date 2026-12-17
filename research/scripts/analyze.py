@@ -3,11 +3,11 @@ def stats(a,k):
  x=np.array([[bool(r[k]) and r[k]==r['target'],bool(r[k]) and r[k]!=r['target'],not r[k] and not r['target'],not r[k] and bool(r['target']),bool(r['target'])] for r in a])
  c,w,n,m,p=x.sum(0)
  return [len(a),p,c,w,n,m,c+w,c/p if p else '',w/len(a),(c+w)/len(a),c/(c+w) if c+w else '',n/(len(a)-p) if p<len(a) else '',np.mean([float(r['ocr']) for r in a]),np.mean([float(r['post']) for r in a])]
-with open('summary.csv','w') as f:
+with open('results/summary.csv','w') as f:
  w=csv.writer(f)
  w.writerow('file mode split subset method N positives correct wrong correct_null missed answers recall error coverage precision specificity ocr_s post_s'.split())
  for file in sys.argv[1:]:
-  a=list(csv.DictReader(open(file+'.csv')))
+  a=list(csv.DictReader(open('results/'+file+'.csv')))
   for mode in sorted(set(r['mode'] for r in a)):
    for split in ['all','development','validation','test']:
     b=[r for r in a if r['mode']==mode and (split=='all' or r['split']==split)]

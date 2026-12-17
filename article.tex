@@ -41,7 +41,7 @@ Peng и соавторы~\cite{peng} исследуют распознавани
 В генераторе предусмотрены пять равновеликих сценариев. В первом присутствует срок с подписью, во втором добавлена дата производства, в третьем срок вынесен под подпись. В четвёртом указан только производственный реквизит с номером партии, в пятом даны две неподписанные даты. Номер партии присутствует во всех сценариях. Примеры исходных изображений приведены на рис.~\ref{fig:data}.
 
 \begin{figure}[htbp]
-\centering\includegraphics[width=\columnwidth]{samples.jpg}
+\centering\includegraphics[width=\columnwidth]{figures/samples.jpg}
 \caption{Синтетические маркировки с точечной печатью, тенью, бликом и горизонтальным смазом}
 \label{fig:data}
 \end{figure}
@@ -56,7 +56,7 @@ Peng и соавторы~\cite{peng} исследуют распознавани
 В отдельном предварительном опыте на 150 изображениях сравнивались PP-OCRv5 mobile с английским распознавателем и PP-OCRv6 tiny. Использованы преобразованные модели RapidOCR~\cite{rapid} в среде ONNX Runtime. Детектор выдаёт четырёхугольники, распознаватель возвращает текст и оценку уверенности для каждой области. Пример показан на рис.~\ref{fig:det}.
 
 \begin{figure}[htbp]
-\centering\includegraphics[width=\columnwidth]{boxes.jpg}
+\centering\includegraphics[width=\columnwidth]{figures/boxes.jpg}
 \caption{Области текста, выделенные PP-OCRv6 tiny. Слева подпись и срок находятся в разных областях}
 \label{fig:det}
 \end{figure}
@@ -180,7 +180,7 @@ PP-OCRv6 tiny & Бинаризация &72&0\\\hline
 На рис.~\ref{fig:mistakes} приведено по одному фрагменту каждой из трёх групп, в которых возникли ошибки. В двух верхних строках искажён месяц, в нижней — год. Для сопоставления с изображением в табл.~\ref{tab:mistakes} сохранён исходный формат записи.
 
 \begin{figure}[htbp]
-\centering\includegraphics[width=\columnwidth]{errors.png}
+\centering\includegraphics[width=\columnwidth]{figures/errors.png}
 \caption{Фрагменты трёх маркировок с ошибочной выдачей даты в порядке строк таблицы~\ref{tab:mistakes}}
 \label{fig:mistakes}
 \end{figure}
@@ -226,7 +226,7 @@ PP-OCRv6 tiny & Бинаризация &72&0\\\hline
 Сформированы 400 новых маркировок по 80 на сценарий. Стороны расположения реквизитов чередуются. В двух сценариях подписи находятся над значениями в двух колонках. Во втором из них правый столбец дополнительно смещён вниз на 40 пикселей. В третьем подпись и значение помещены в одну строку. Отказ требуется при отсутствии обозначения срока либо при двух разных сроках с положительными подписями. Примеры детекции показаны на рис.~\ref{fig:columns}.
 
 \begin{figure}[htbp]
-\centering\includegraphics[width=.94\columnwidth]{columns.png}
+\centering\includegraphics[width=.94\columnwidth]{figures/columns.png}
 \caption{Две колонки и смещение правой колонки. В нижнем примере за подписью USE BY в порядке чтения идёт дата производства из левого столбца}
 \label{fig:columns}
 \end{figure}

@@ -1,11 +1,11 @@
 from score import D,decide
 from methods import methods
 import csv,json,re,collections
-m={r['image']:r for r in map(json.loads,open('products_meta.jsonl'))}
+m={r['image']:r for r in map(json.loads,open('results/products_meta.jsonl'))}
 counts=collections.Counter()
-with open('products_diagnostic.csv','w') as f:
+with open('results/products_diagnostic.csv','w') as f:
  w=csv.writer(f);w.writerow(['image','target_in_candidates','any_candidate','linked','other_date'])
- for b in map(json.loads,open('products.jsonl')):
+ for b in map(json.loads,open('results/products.jsonl')):
     r=m[b['image']];t=r['target']
     if not t:continue
     values=set()

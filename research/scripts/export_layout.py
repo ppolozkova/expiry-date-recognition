@@ -11,9 +11,9 @@ def uniform(r):
     r['file_name']=r.pop('image')
     return r
 with open(out/'metadata.jsonl','w') as f:
- for row in map(json.loads,open('layout/manifest.jsonl')):
+ for row in map(json.loads,open('data/layout/manifest.jsonl')):
     target=out/row['image']
-    if (Path('layout/images')/row['image']).exists():
-        shutil.copyfile(Path('layout/images')/row['image'],target)
+    if (Path('data/layout/images')/row['image']).exists():
+        shutil.copyfile(Path('data/layout/images')/row['image'],target)
     assert target.is_file()
     print(json.dumps(uniform(row)),file=f)

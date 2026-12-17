@@ -3,7 +3,7 @@ import datetime,json,sys
 root=Path(sys.argv[1])
 a=json.load(open(root/'annotations.json'))
 assert len(a)==665
-with open(root/'manifest.jsonl','w') as f,open('products_meta.jsonl','w') as out:
+with open(root/'manifest.jsonl','w') as f,open('results/products_meta.jsonl','w') as out:
  for name,r in sorted(a.items()):
     b,=[x for x in r['ann'] if x['cls']=='exp']
     z={x['cls']:x['transcription'].strip() for x in b['dmy_ann']}

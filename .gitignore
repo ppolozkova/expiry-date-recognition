@@ -14,3 +14,7 @@ research/repeat.txt
 research/products_raw.jsonl
 research/layout/images/
 research/repeat-additional.txt
+/build/
+/dist/
+research/data/corpus/images/
+research/data/layout/images/

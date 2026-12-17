@@ -50,4 +50,4 @@ def generate(root,n=40,seed=2026):
    records.append(dict(seed=seed,font=Path(font.path).name,matrix=M.tolist(),image=name,group=i,split=split,scenario=s,condition=cond,material=material,print_type='dot' if dot else 'solid',target=e.isoformat() if s not in ['absent','ambiguous'] else None,lines=labels))
  (root/'manifest.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in records))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('--out',default='corpus');p.add_argument('--groups',type=int,default=1000);p.add_argument('--seed',type=int,default=171226);a=p.parse_args();generate(a.out,a.groups,a.seed)
+ p=argparse.ArgumentParser();p.add_argument('--out',default='data/corpus');p.add_argument('--groups',type=int,default=1000);p.add_argument('--seed',type=int,default=171226);a=p.parse_args();generate(a.out,a.groups,a.seed)

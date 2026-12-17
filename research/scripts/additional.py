@@ -1,9 +1,9 @@
 from methods import methods
 from collections import defaultdict
 import numpy as np,json,csv
-def read(name):return list(map(json.loads,open(name+'.jsonl')))
+def read(name):return list(map(json.loads,open(('data/' if '/' in name else 'results/')+name+'.jsonl')))
 def save(name,rows):
- with open(name+'.csv','w') as f:
+ with open('results/'+name+'.csv','w') as f:
     w=csv.DictWriter(f,rows[0]);w.writeheader();w.writerows(rows)
 summaries=[]
 def evaluate(name,manifest,raw,subsets,bootstrap=False):

@@ -2,10 +2,14 @@
 import csv, json, collections, pathlib, sys
 from score import decide
 def records(path):
+    if isinstance(path, str) and '/' in path:
+        path = pathlib.Path('data') / path
+    elif isinstance(path, str):
+        path = pathlib.Path('results') / path
     with open(path,encoding='utf-8') as f:
         return list(map(json.loads,f))
 def table(path):
-    with open(path,encoding='utf-8-sig',newline='') as f:
+    with open(pathlib.Path("results") / path,encoding='utf-8-sig',newline='') as f:
         return list(csv.DictReader(f))
 meta=records('corpus/manifest.jsonl')
 assert len(meta)==6000 and len({x['image'] for x in meta})==6000
